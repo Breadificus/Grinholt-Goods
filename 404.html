@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grinholt Goods — Nature, Comfort, Adventure</title>
+  <meta name="description" content="Premium nature-inspired home goods, apparel and accessories for slow mornings, trail days and cozy evenings.">
+  <meta name="theme-color" content="#102018">
+  <meta property="og:title" content="Grinholt Goods">
+  <meta property="og:description" content="Bring the quiet outdoors home.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="Grinholt Goods home">
+        <svg class="brand-mark" viewBox="0 0 78 48" aria-hidden="true">
+          <path d="M4 40 23 16l10 13L44 8l30 32"/>
+          <path d="M10 40h58"/>
+          <circle cx="62" cy="13" r="4"/>
+        </svg>
+        <span>
+          <strong>Grinholt Goods</strong>
+          <small>Nature · Comfort · Adventure</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#world">The world</a>
+        <a href="#story">Story</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="live-pill" id="catalog-status"><i></i> Preview catalog</span>
+        <a class="store-link" href="https://grinholtgoods.printify.me/" target="_blank" rel="noopener noreferrer">Store ↗</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+          <b class="sr-only">Toggle menu</b>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#shop">Shop</a>
+      <a href="#world">The world</a>
+      <a href="#story">Story</a>
+      <a href="https://grinholtgoods.printify.me/" target="_blank" rel="noopener noreferrer">Open Pop-Up Store ↗</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-image" data-parallax="0.14"></div>
+      <div class="hero-wash"></div>
+
+      <div class="hero-ornament hero-ornament-one" aria-hidden="true"></div>
+      <div class="hero-ornament hero-ornament-two" aria-hidden="true"></div>
+
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal-up">
+          <p class="kicker"><span></span> Designed for quieter living</p>
+          <h1>Bring the wild<br><em>closer.</em></h1>
+          <p class="lead">A considered collection of mountain-inspired objects for home, trail and everything in between.</p>
+          <div class="hero-buttons">
+            <a class="button button-gold magnetic" href="#shop">Shop the collection</a>
+            <a class="button button-glass magnetic" href="#story">Discover Grinholt</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal-up delay-2">
+          <span class="hero-card-label">Field note · 001</span>
+          <p>“The best rooms feel like somewhere you would happily get snowed in.”</p>
+          <div>
+            <span>Mountain living</span>
+            <span>Est. 2026</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="shell hero-bottom-inner">
+          <span>Made to order</span>
+          <span>Worldwide delivery options</span>
+          <span>Secure Printify checkout</span>
+          <a href="#shop">Scroll to explore ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Brand themes">
+      <div class="marquee-track">
+        <span>Mountain mornings</span><i>◆</i>
+        <span>Cabin comfort</span><i>◆</i>
+        <span>Quiet adventure</span><i>◆</i>
+        <span>Useful beauty</span><i>◆</i>
+        <span>Mountain mornings</span><i>◆</i>
+        <span>Cabin comfort</span><i>◆</i>
+        <span>Quiet adventure</span><i>◆</i>
+        <span>Useful beauty</span><i>◆</i>
+      </div>
+    </section>
+
+    <section class="world section" id="world">
+      <div class="shell">
+        <div class="editorial-heading">
+          <p class="eyebrow">Enter the Grinholt world</p>
+          <h2>Objects with a little<br><em>weather in them.</em></h2>
+          <p class="side-copy">Muted landscapes, natural textures and pieces that make the everyday feel more intentional.</p>
+        </div>
+
+        <div class="world-grid">
+          <article class="world-panel world-large reveal-card" data-filter-jump="home">
+            <img src="assets/images/velveteen.webp" alt="Snowy cabin blanket in a warm interior" loading="lazy">
+            <div class="world-overlay"></div>
+            <div class="world-content">
+              <span>01 · Home</span>
+              <h3>Cabin<br>Comfort</h3>
+              <p>Soft layers, warm drinks and walls worth looking at.</p>
+              <button>Explore home goods →</button>
+            </div>
+          </article>
+
+          <article class="world-panel reveal-card" data-filter-jump="wear">
+            <img src="assets/images/hoodie.webp" alt="Dark mountain hoodie" loading="lazy">
+            <div class="world-overlay"></div>
+            <div class="world-content">
+              <span>02 · Apparel</span>
+              <h3>Trail<br>Layers</h3>
+              <button>Explore apparel →</button>
+            </div>
+          </article>
+
+          <article class="world-panel reveal-card" data-filter-jump="accessories">
+            <img src="assets/images/cap.webp" alt="Mountain sunrise dad cap" loading="lazy">
+            <div class="world-overlay"></div>
+            <div class="world-content">
+              <span>03 · Accessories</span>
+              <h3>Small<br>Adventures</h3>
+              <button>Explore accessories →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop section" id="shop">
+      <div class="shell">
+        <div class="shop-head">
+          <div>
+            <p class="eyebrow">The current collection</p>
+            <h2>Choose your<br><em>next favorite.</em></h2>
+          </div>
+          <div class="shop-tools">
+            <p id="sync-message">Showing the built-in preview catalog.</p>
+            <div class="filters" role="group" aria-label="Filter products">
+              <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter" data-filter="home" aria-pressed="false">Home</button>
+              <button class="filter" data-filter="wear" aria-pressed="false">Apparel</button>
+              <button class="filter" data-filter="accessories" aria-pressed="false">Accessories</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="catalog-error" id="catalog-error" hidden>
+          Live catalog connection is not active yet, so the local preview products are being shown.
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-art" aria-hidden="true">
+        <svg viewBox="0 0 1500 420" preserveAspectRatio="none">
+          <path d="M0 360 C170 190 280 260 390 130 C510 0 610 220 735 90 C880 -70 980 230 1120 100 C1260 -30 1360 160 1500 80" />
+          <path d="M0 395 C220 285 300 360 470 250 C650 130 720 330 900 220 C1100 90 1260 300 1500 180" />
+        </svg>
+      </div>
+      <div class="shell statement-inner">
+        <p class="eyebrow light">Our design rule</p>
+        <blockquote>Keep it useful.<br>Make it beautiful.<br><em>Leave room to breathe.</em></blockquote>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="shell story-grid">
+        <div class="story-visual reveal-card">
+          <img src="assets/images/story.webp" alt="Mountain lake sherpa blanket on a sofa" loading="lazy">
+          <div class="story-badge">
+            <span>Made for</span>
+            <strong>the pause</strong>
+            <span>between adventures</span>
+          </div>
+        </div>
+
+        <div class="story-copy">
+          <p class="eyebrow">About Grinholt</p>
+          <h2>Not loud.<br><em>Still memorable.</em></h2>
+          <p class="story-lead">Grinholt Goods began with a simple idea: everyday products can carry the mood of a place.</p>
+          <p>Each design borrows from forests, cabins, mountain lakes and that clean-air feeling after rain. Products are made to order through Printify, which means the item is produced after someone chooses it.</p>
+          <div class="story-points">
+            <span><b>01</b> Nature-led design</span>
+            <span><b>02</b> Made on demand</span>
+            <span><b>03</b> Direct fulfillment</span>
+          </div>
+          <a class="underline-link" href="https://grinholtgoods.printify.me/" target="_blank" rel="noopener noreferrer">Visit the official Pop-Up Store ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="coming">
+      <div class="shell coming-grid">
+        <div class="coming-label">
+          <span>Next drop</span>
+          <small>In development</small>
+        </div>
+        <div>
+          <p class="eyebrow light">On the workbench</p>
+          <h2>Cabin-inspired<br><em>candles.</em></h2>
+        </div>
+        <div class="coming-copy">
+          <p>A collection of warm, coastal and botanical scents is being prepared for the store.</p>
+          <a class="button button-cream magnetic" href="https://grinholtgoods.printify.me/" target="_blank" rel="noopener noreferrer">Watch new arrivals ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-main">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 78 48" aria-hidden="true">
+          <path d="M4 40 23 16l10 13L44 8l30 32"/>
+          <path d="M10 40h58"/>
+          <circle cx="62" cy="13" r="4"/>
+        </svg>
+        <h2>Grinholt<br><em>Goods.</em></h2>
+      </div>
+      <div class="footer-nav">
+        <span>Navigate</span>
+        <a href="#shop">Shop</a>
+        <a href="#world">Collections</a>
+        <a href="#story">Our story</a>
+      </div>
+      <div class="footer-nav">
+        <span>Store</span>
+        <a href="https://grinholtgoods.printify.me/" target="_blank" rel="noopener noreferrer">Pop-Up Store ↗</a>
+        <a href="https://grinholtgoods.printify.me/" target="_blank" rel="noopener noreferrer">Shipping & checkout ↗</a>
+      </div>
+      <div class="footer-note">
+        <span>How ordering works</span>
+        <p>Product selection and checkout happen in the linked Printify Pop-Up Store. Printify handles payment, production, shipping and customer support.</p>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>© <span id="year"></span> Grinholt Goods</span>
+      <span>Built for the long way home.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
